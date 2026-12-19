@@ -1,0 +1,15 @@
+ratio 1/4 both normal fractions 946493/1754266
+ratio 1/2 both normal fractions 925115341/1798122650
+ratio 1 both normal fractions 1/2
+ratio 2 both normal fractions 873007309/1798122650
+ratio 4 both normal fractions 807773/1754266
+drag fractions [Fraction(51077471168, 1038554417389), Fraction(16489328, 225423181)] absolute difference 0.02396701027770444
+PASS one-period modal response and power balance
+n 2 largest sampled error 0.1014631846616133 upper bound 0.10911098162285167 noise gain 0.8690744161893916
+n 8 largest sampled error 0.00480279510793391 upper bound 0.004816758952862067 noise gain 1.3900754699478504
+n 18 largest sampled error 0.0002104864366720971 upper bound 0.00021051248756017604 noise gain 1.656858572256744
+n 32 largest sampled error 9.13872016677919e-06 upper bound 9.138768813126902e-06 noise gain 1.8422982082605361
+n 50 largest sampled error 3.9578294869224706e-07 upper bound 3.957830395755742e-07 noise gain 1.9853629152675798
+n 72 largest sampled error 1.712377090123951e-08 upper bound 1.7123771070541775e-08 noise gain 2.101973398935279
+n 98 largest sampled error 7.405207003152725e-10 upper bound 7.405207529693217e-10 noise gain 2.20043352456011
+PASS

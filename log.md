@@ -1,0 +1,9 @@
+# Work record
+
+An exploratory rough-contact calculation used a finite stencil of screened forces on frozen patches at sampled translations. The static interaction is conservative. Its instantaneous signed lateral traction therefore cannot be equated with irreversible work per distance. None of its fitted or simulated values enters this proof.
+
+I checked [Peng et al. on dry glass](https://arxiv.org/abs/2606.02128) for the role of neutralization and retained-charge measurements. [Arista on induced forces for a moving charge](https://journals.aps.org/pra/abstract/10.1103/PhysRevA.49.1885) gives background on dielectric stopping and image forces. Here a traveling harmonic gives normal and drag kernels from one passive mode energy. This distinction between normal and dissipative response is established physics.
+
+The first test was the single-speed ambiguity. I then used polynomial annihilation to produce a pair agreeing at five prescribed speeds. I tested several geometric grids of relaxation times and selected ratio four as a visible example, without use of experimental data. For arbitrary finite speed sets I reduced the worst-case error to uniform rational approximation and used a logarithmic product bound in the spirit of Newman's absolute-value problem. I checked [Trefethen, Nakatsukasa and Weideman](https://arxiv.org/abs/2007.11828) for context on root-exponential approximation and quadrature. A reciprocal-speed difference converted the physical kernels to a shifted hyperbolic secant sum. This gave a constructive upper bound whose order matches the lower bound. The finite examples and checks use only the assumptions in proof.md.
+
+I found no prior PC-4994 result in the available accepted list or GitHub issue-title search. No historical priority or general validation across materials is claimed.
